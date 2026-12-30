@@ -53,9 +53,10 @@ a:hover { text-decoration-thickness: 2px; }
 .hero { position: relative; background: var(--dark); color: #fff; }
 .hero img { display: block; width: 100%; height: clamp(24rem, 49vw, 42rem); object-fit: cover; object-position: 70% 25%; }
 .hero-text { position: absolute; inset: 0; display: flex; align-items: center; background: linear-gradient(90deg, rgb(15 45 36 / .88), rgb(15 45 36 / .7) 38%, rgb(15 45 36 / 0) 64%); }
-.hero h1 { font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 750; letter-spacing: -.025em; max-width: 60%; }
-.hero h1 span { display: block; font-size: .58em; font-weight: 500; letter-spacing: -.01em; margin-top: .5rem; }
-.date { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 1.75rem; }
+.hero h1 { font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 500; letter-spacing: -.025em; max-width: 60%; }
+.hero .name { display: block; font-weight: 750; margin-bottom: .6em; }
+.hero .district { display: block; font-size: .58em; font-weight: 500; letter-spacing: -.01em; margin-top: .5rem; }
+.date { font-size: 1.25rem; font-weight: 600; margin: 3.25rem 0 1.75rem; }
 .traits { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin: 0; font-size: 1.0625rem; }
 
 /* Abschnitte */
@@ -109,7 +110,7 @@ details > :not(summary) { padding-bottom: 1.5rem; }
   .hero img { height: auto; aspect-ratio: 1 / 1; object-position: 86% 50%; }
   .hero-text { position: static; background: none; padding: 2rem 0 2.25rem; }
   .hero h1 { max-width: none; }
-  .date { margin: 1rem 0; }
+  .date { margin: 2.5rem 0 1rem; }
   .values { grid-template-columns: 1fr; gap: 1.5rem; }
   .skills { columns: 1; }
   .tasks div, .cv > div { grid-template-columns: 1fr; }
