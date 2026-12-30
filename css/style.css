@@ -53,11 +53,12 @@ a:hover { text-decoration-thickness: 2px; }
 .hero { position: relative; background: var(--dark); color: #fff; }
 .hero img { display: block; width: 100%; height: clamp(24rem, 49vw, 42rem); object-fit: cover; object-position: 70% 25%; }
 .hero-text { position: absolute; inset: 0; display: flex; align-items: center; background: linear-gradient(90deg, rgb(15 45 36 / .88), rgb(15 45 36 / .7) 38%, rgb(15 45 36 / 0) 64%); }
-.hero h1 { font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 500; letter-spacing: -.025em; max-width: 60%; }
+.hero { --title: clamp(2rem, 4vw, 3.5rem); }
+.hero h1 { font-size: var(--title); font-weight: 500; letter-spacing: -.025em; max-width: 60%; }
 .hero .name { display: block; font-weight: 750; margin-bottom: .6em; }
 .hero .district { display: block; font-size: .58em; font-weight: 500; letter-spacing: -.01em; margin-top: .5rem; }
-.date { font-size: 1.25rem; font-weight: 600; margin: 3.25rem 0 1.75rem; }
-.traits { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin: 0; font-size: 1.0625rem; }
+.date { font-size: calc(var(--title) * .58); line-height: 1.15; font-weight: 600; margin: .75rem 0 0; }
+.traits { position: absolute; bottom: clamp(1.5rem, 4vw, 3.25rem); display: flex; flex-wrap: wrap; gap: .25rem .75rem; margin: 0; font-size: 1.0625rem; }
 
 /* Abschnitte */
 .section { padding-block: clamp(3rem, 7vw, 5.5rem); }
@@ -110,7 +111,7 @@ details > :not(summary) { padding-bottom: 1.5rem; }
   .hero img { height: auto; aspect-ratio: 1 / 1; object-position: 86% 50%; }
   .hero-text { position: static; background: none; padding: 2rem 0 2.25rem; }
   .hero h1 { max-width: none; }
-  .date { margin: 2.5rem 0 1rem; }
+  .traits { position: static; margin-top: 2.5rem; gap: .25rem .5rem; font-size: .9375rem; }
   .values { grid-template-columns: 1fr; gap: 1.5rem; }
   .skills { columns: 1; }
   .tasks div, .cv > div { grid-template-columns: 1fr; }
