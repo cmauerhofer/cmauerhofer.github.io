@@ -90,7 +90,16 @@ details > :not(summary) { padding-bottom: 1.5rem; }
 .cv ul { margin: .25rem 0 0; padding-left: 1.1rem; }
 
 .contact { font-size: 1.25rem; margin: 0; }
+.linkedin { display: inline-flex; align-items: center; gap: .65rem; margin-top: 1.25rem; font-size: 1.125rem; }
 .site-footer { padding: 2rem 0; font-size: .9375rem; color: var(--muted); }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; }
+.site-footer nav { display: flex; gap: 1.5rem; }
+.site-footer a { color: inherit; }
+
+/* Impressum und Datenschutz */
+.legal { min-height: 100vh; display: flex; flex-direction: column; }
+.legal main { flex: 1; }
+.legal h1 { font-size: clamp(1.65rem, 1.3rem + 1.4vw, 2.25rem); letter-spacing: -.015em; margin-bottom: 1.75rem; }
 
 @media (max-width: 46rem) {
   .site-header .wide { display: none; }
