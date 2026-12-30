@@ -58,8 +58,8 @@ a:hover { text-decoration-thickness: 2px; }
 .hero .name { display: block; font-weight: 750; margin-bottom: .6em; }
 .hero .district { display: block; font-size: .58em; font-weight: 500; letter-spacing: -.01em; margin-top: .5rem; }
 .date { font-size: calc(var(--title) * .58); line-height: 1.15; font-weight: 600; margin: .75rem 0 0; }
-.traits { position: absolute; bottom: clamp(1.5rem, 4vw, 3.25rem); display: flex; flex-wrap: wrap; gap: .25rem .75rem; margin: 0; font-size: 1.0625rem; }
-.traits .dot { font-size: 1.75em; line-height: 1; align-self: center; }
+.traits { position: absolute; bottom: clamp(1.5rem, 4vw, 3.25rem); display: flex; flex-wrap: wrap; gap: .25rem .4em; margin: 0; font-size: calc(var(--title) * .58); line-height: 1.15; letter-spacing: -.01em; }
+.traits .dot { font-size: 1.75em; line-height: 1; align-self: center; position: relative; top: -.12em; }
 
 /* Abschnitte */
 .section { padding-block: clamp(3rem, 7vw, 5.5rem); }
@@ -112,7 +112,7 @@ details > :not(summary) { padding-bottom: 1.5rem; }
   .hero img { height: auto; aspect-ratio: 1 / 1; object-position: 86% 50%; }
   .hero-text { position: static; background: none; padding: 2rem 0 2.25rem; }
   .hero h1 { max-width: none; }
-  .traits { position: static; margin-top: 2.5rem; gap: .25rem .5rem; font-size: .9375rem; }
+  .traits { position: static; margin-top: 2.5rem; font-size: min(calc(var(--title) * .58), 4.3vw); }
   .values { grid-template-columns: 1fr; gap: 1.5rem; }
   .skills { columns: 1; }
   .tasks div, .cv > div { grid-template-columns: 1fr; }
