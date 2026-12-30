@@ -90,7 +90,10 @@ details > :not(summary) { padding-bottom: 1.5rem; }
 .cv ul { margin: .25rem 0 0; padding-left: 1.1rem; }
 
 .contact { font-size: 1.25rem; margin: 0; }
-.linkedin { display: inline-flex; align-items: center; gap: .65rem; margin-top: 1.25rem; font-size: 1.125rem; }
+.contact-row { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+.linkedin { flex: none; }
+.linkedin svg { display: block; }
+.linkedin:hover { color: var(--ink); }
 .site-footer { padding: 2rem 0; font-size: .9375rem; color: var(--muted); }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; }
 .site-footer nav { display: flex; gap: 1.5rem; }
